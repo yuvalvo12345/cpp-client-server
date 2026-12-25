@@ -56,7 +56,7 @@ This is a learning project, not an internet-facing production service. The origi
 - `src/InventoryManager.*` – shared inventory and synchronization.
 - `src/Item.*` – item state and operations.
 
-Original collaborative coursework by Yuval Volevich and a course partner. Student IDs and partner personal identifiers have been removed. Source logic is preserved; build tooling and documentation were added for the portfolio. Publication requires review of course rules and coauthor permission.
+Original collaborative coursework by Yuval Volevich and a course partner. Student IDs and partner personal identifiers have been removed. Source logic is preserved; build tooling and documentation were added for the portfolio. Published as a collaborative coursework portfolio with permission confirmed by the contributor.
 
 ## Verification
 
