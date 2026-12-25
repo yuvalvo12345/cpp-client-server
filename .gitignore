@@ -1,0 +1,15 @@
+# Build outputs and local files
+/build/
+*.o
+*.class
+*.exe
+*.obj
+*.com
+*.csv
+*.db
+.env
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
