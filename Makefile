@@ -14,3 +14,7 @@ build/client: src/client.cpp
 
 clean:
 	rm -rf build
+
+.PHONY: test
+test: all
+	python3 tests/smoke_test.py

@@ -61,3 +61,11 @@ Original collaborative coursework by Yuval Volevich and a course partner. Studen
 ## Verification
 
 The server and client were compiled with GCC using the included Makefile. A local loopback smoke test confirmed HELLO, LIST, BORROW, RETURN and QUIT against the server. Compiler warnings remain in the original source (exception caught by value and member initialization order); concurrent WAIT behavior has not been exhaustively tested.
+
+Run the reproducible integration test with:
+
+```sh
+make test
+```
+
+The test checks two simultaneous client connections, unauthenticated command rejection, exclusive borrowing, return, and a second successful borrow. GitHub Actions is configured to run the same test on pushes and pull requests.
